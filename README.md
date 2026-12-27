@@ -18,7 +18,7 @@ Requires Zig 0.17.x.
 Add vst3-zig as a dependency:
 
 ```bash
-zig fetch --save git+https://github.com/szkkng/vst3-zig#zig-0.17.x
+zig fetch --save git+https://github.com/kentaro-tools/vst3-zig#zig-0.17.x
 ```
 
 Import the `vst3_zig` module in your `build.zig`:
