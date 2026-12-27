@@ -34,10 +34,6 @@ const vst3 = b.dependency("vst3_zig", .{});
 your_module.addImport("vst3", vst3.module("vst3_zig"));
 ```
 
-## Usage
-
-See the minimal gain example: [hello-vst3-zig](https://github.com/szkkng/hello-vst3-zig)
-
 ## License
 
 MIT.
